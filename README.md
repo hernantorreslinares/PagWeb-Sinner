@@ -6,7 +6,7 @@ Prototipo de sitio institucional de Sinner, con inicio, proyectos, páginas indi
 
 ## Ver el demo
 
-[Ver sitio publicado](https://hernantorreslinares.github.io/pagweb-sinner/) (GitHub Pages)
+[Ver sitio publicado](https://hernantorreslinares.github.io/PagWeb-Sinner/) (GitHub Pages)
 
 ## Desarrollo
 
