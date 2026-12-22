@@ -2,6 +2,12 @@
 
 Prototipo de sitio institucional de Sinner, con inicio, proyectos, páginas individuales de proyectos, sobre nosotros, servicios y contacto.
 
+> Propuesta comercial no concretada. Este sitio se desarrolló como muestra visual para una cotización que no avanzó; no representa una relación comercial vigente con ninguna empresa.
+
+## Ver el demo
+
+[Ver sitio publicado](https://hernantorreslinares.github.io/pagweb-sinner/) (GitHub Pages)
+
 ## Desarrollo
 
 Sitio estático en HTML, CSS y JavaScript, sin instalación de dependencias ni proceso de compilación. Para probarlo localmente, desde esta carpeta:
@@ -10,7 +16,7 @@ Sitio estático en HTML, CSS y JavaScript, sin instalación de dependencias ni p
 python -m http.server 8000
 ```
 
-Abrir http://localhost:8000. Usar un servidor local permite cargar correctamente las imágenes con rutas absolutas de `/img/`.
+Abrir http://localhost:8000.
 
 ## Estructura
 
